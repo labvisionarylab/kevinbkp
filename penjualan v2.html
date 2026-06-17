@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisionaryLab.id - Creative Digital Agency</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            font-family:'Poppins',sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#0b1120;
+            color:white;
+        }
+
+        .navbar{
+            background:rgba(15,23,42,.8);
+            backdrop-filter:blur(12px);
+        }
+
+        .navbar-brand{
+            font-weight:700;
+            color:#fff !important;
+        }
+
+        .navbar-brand span{
+            color:#00d4ff;
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            background:
+            radial-gradient(circle at top right,#00d4ff33,transparent),
+            radial-gradient(circle at bottom left,#7c3aed33,transparent);
+        }
+
+        .hero h1{
+            font-size:60px;
+            font-weight:800;
+        }
+
+        .hero span{
+            color:#00d4ff;
+        }
+
+        .glass{
+            background:rgba(255,255,255,.05);
+            border:1px solid rgba(255,255,255,.1);
+            backdrop-filter:blur(15px);
+            border-radius:20px;
+        }
+
+        .btn-primary{
+            background:#00d4ff;
+            border:none;
+        }
+
+        .btn-outline-light:hover{
+            color:black;
+        }
+
+        .stats{
+            padding:80px 0;
+        }
+
+        .card-custom{
+            background:#111827;
+            border:none;
+            border-radius:20px;
+            color:white;
+            transition:.3s;
+        }
+
+        .card-custom:hover{
+            transform:translateY(-10px);
+            box-shadow:0 0 25px #00d4ff55;
+        }
+
+        .portfolio img{
+            border-radius:20px;
+            transition:.3s;
+        }
+
+        .portfolio img:hover{
+            transform:scale(1.03);
+        }
+
+        .cta{
+            background:linear-gradient(135deg,#00d4ff,#2563eb);
+            border-radius:30px;
+        }
+
+        footer{
+            background:#020617;
+        }
+
+        .wa-btn{
+            position:fixed;
+            right:20px;
+            bottom:20px;
+            width:60px;
+            height:60px;
+            border-radius:50%;
+            background:#25D366;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:white;
+            font-size:28px;
+            z-index:999;
+            text-decoration:none;
+        }
+
+        @media(max-width:768px){
+            .hero h1{
+                font-size:38px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            Visionary<span>Lab.id</span>
+        </a>
+
+        <button class="navbar-toggler"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <h1>
+                    Build Your <span>Digital Future</span>
+                </h1>
+
+                <p class="lead my-4">
+                    Jasa desain grafis, editing video,
+                    fotografi dan pembuatan website profesional.
+                </p>
+
+                <a href="#portfolio" class="btn btn-primary btn-lg me-2">
+                    Portfolio
+                </a>
+
+                <a href="#contact" class="btn btn-outline-light btn-lg">
+                    Hubungi Kami
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="glass p-5 text-center">
+                    <h3>Creative Digital Agency</h3>
+                    <p>
+                        Modern • Professional • Responsive
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Statistik -->
+<section class="stats text-center">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-3">
+                <h2>150+</h2>
+                <p>Project</p>
+            </div>
+
+            <div class="col-md-3">
+                <h2>50+</h2>
+                <p>Client</p>
+            </div>
+
+            <div class="col-md-3">
+                <h2>99%</h2>
+                <p>Satisfaction</p>
+            </div>
+
+            <div class="col-md-3">
+                <h2>24/7</h2>
+                <p>Support</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Layanan Kami
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="card card-custom p-4 text-center">
+                    <i class="fas fa-palette fa-3x mb-3"></i>
+                    <h4>Design</h4>
+                    <p>Poster, logo, banner dan branding.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card card-custom p-4 text-center">
+                    <i class="fas fa-video fa-3x mb-3"></i>
+                    <h4>Editing</h4>
+                    <p>Video cinematic dan promosi.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card card-custom p-4 text-center">
+                    <i class="fas fa-camera fa-3x mb-3"></i>
+                    <h4>Photography</h4>
+                    <p>Produk dan dokumentasi event.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card card-custom p-4 text-center">
+                    <i class="fas fa-code fa-3x mb-3"></i>
+                    <h4>Website</h4>
+                    <p>Landing page modern.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio" class="portfolio py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">Portfolio</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <img src="https://picsum.photos/500/350?1"
+                class="img-fluid">
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://picsum.photos/500/350?2"
+                class="img-fluid">
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://picsum.photos/500/350?3"
+                class="img-fluid">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Paket Harga
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card card-custom p-4 text-center">
+                    <h3>Basic</h3>
+                    <h1>50K</h1>
+                    <p>Desain sederhana</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-custom p-4 text-center">
+                    <h3>Standard</h3>
+                    <h1>150K</h1>
+                    <p>Website & Editing</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card card-custom p-4 text-center">
+                    <h3>Premium</h3>
+                    <h1>500K</h1>
+                    <p>Project lengkap</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="container py-5">
+    <div class="cta p-5 text-center">
+        <h2>Siap Memulai Project?</h2>
+        <p>Mari bangun identitas digital Anda bersama kami.</p>
+
+        <a href="#" class="btn btn-light btn-lg">
+            Order Sekarang
+        </a>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5">
+    <div class="container text-center">
+        <h2>Kontak Kami</h2>
+
+        <p>WhatsApp: 08xxxxxxxxxx</p>
+        <p>Email: visionarylab@gmail.com</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 text-center">
+    <p class="mb-0">
+        © 2026 VisionaryLab.id - All Rights Reserved
+    </p>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/6281234567890"
+class="wa-btn">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
